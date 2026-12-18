@@ -10,8 +10,6 @@
       "Bash(git stash drop *)",
       "Bash(git clean *)",
       "Bash(git restore *)",
-      "Bash(gh pr merge *)",
-      "Bash(gh api *merge*)",
       "Read(*.pem)",
       "Read(data/**)",
       "Edit(/.claude/hooks/**)",
